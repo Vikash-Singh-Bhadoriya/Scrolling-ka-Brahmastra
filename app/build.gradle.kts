@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.vikashsinghapp.rabbitholereplay"
+    namespace = "com.vikashsinghapp.scrollingkabrahmastra"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.vikashsinghapp.rabbitholereplay"
+        applicationId = "com.vikashsinghapp.scrollingkabrahmastra"
         minSdk = 26
         targetSdk = 36
         versionCode = 1

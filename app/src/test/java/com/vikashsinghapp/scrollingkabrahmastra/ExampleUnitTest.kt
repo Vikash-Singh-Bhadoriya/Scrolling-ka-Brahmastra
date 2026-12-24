@@ -1,4 +1,4 @@
-package com.vikashsinghapp.rabbitholereplay
+package com.vikashsinghapp.scrollingkabrahmastra
 
 import org.junit.Test
 

@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Rabbit Hole Replay"
+rootProject.name = "ScrollingKaBrahmastra"
 include(":app")
  

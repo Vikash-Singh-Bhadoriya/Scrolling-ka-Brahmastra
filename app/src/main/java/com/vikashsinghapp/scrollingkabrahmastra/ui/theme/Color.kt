@@ -1,4 +1,4 @@
-package com.vikashsinghapp.rabbitholereplay.ui.theme
+package com.vikashsinghapp.scrollingkabrahmastra.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
