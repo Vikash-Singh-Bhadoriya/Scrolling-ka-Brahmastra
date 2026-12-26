@@ -1,7 +1,7 @@
 package com.vikashsinghapp.scrollingkabrahmastra
 
 import android.os.SystemClock
-import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -34,7 +34,8 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -93,7 +94,12 @@ private fun OverlayContent(
                 modifier = Modifier.verticalScroll(rememberScrollState()).padding(20.dp),
                 horizontalAlignment = Alignment.CenterHorizontally
               ) {
-                PlaceholderImage(Modifier.fillMaxWidth().aspectRatio(1.15f))
+                Image(
+                    painter = painterResource(R.drawable.body),
+                    contentDescription = "Meri wall photo",
+                    modifier = Modifier.fillMaxWidth().aspectRatio(1.15f),
+                    contentScale = ContentScale.Fit
+                )
                 Spacer(Modifier.height(28.dp))
                 Text(
                     text = if (choosingReason) "Kyun khol raha hai?" else "Tum beta bas scroll hi karte raho 🤡",
@@ -132,19 +138,6 @@ private fun OverlayContent(
                 }
               }
             }
-        }
-    }
-}
-
-@Composable
-private fun PlaceholderImage(modifier: Modifier = Modifier) {
-    Surface(modifier = modifier, shape = RoundedCornerShape(12.dp), color = Color(0xFFFFE3AB)) {
-        Canvas(Modifier.fillMaxSize()) {
-            val w = size.width
-            val h = size.height
-            val line = Color(0xFFBE9555)
-            drawLine(line, Offset(w * .1f, h * .1f), Offset(w * .9f, h * .9f), strokeWidth = 2.dp.toPx())
-            drawLine(line, Offset(w * .9f, h * .1f), Offset(w * .1f, h * .9f), strokeWidth = 2.dp.toPx())
         }
     }
 }
